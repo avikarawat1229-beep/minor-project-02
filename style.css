@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:wght@400;500;600;700&family=Rubik+Bubbles&display=swap');
+
+body{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "poppins",sans-serif;
+  background-color: #1a1a1a;
+  color: white;
+}
+h3{
+  font-family: "Alan Sans", sans-serif;
+}

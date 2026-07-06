@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExpenWise</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="py-3 px-6 bg-white shadow-sm shadow-blue-200">
+    <div class="container flex justify-between items-center mx-auto">
+      <h3 class="text-indigo-700">ExpenseWise</h3>
+      <div class="flex gap-6 text-gray-600 text-sm">
+        <a class="hover:text-blue-500" href="#features">Features</a>
+        <a class="hover:text-blue-500 " href="#pricing">Pricing</a>
+        <a class="hover:text-blue-500 " href="#login">Login</a>
+      </div>
+      <button
+        class="hidden md:block h-9 w-20 text-sm rounded-full border-2 border-transparent bg-slate-900 hover:bg-slate-700">
+        Sign Up
+      </button>
+      <button class="md:hidden text-gray-700" id="menu-btn">
+        ☰
+      </button>
+    </div>
+  </nav>
+
+  <section class="py-4 m-1 rounded-md shadow-white shadow-sm bg-violet-500 text-center">
+    <div class="container mx-auto max-w-2xl">
+      <p class="text-indigo-00 text-sm font-medium mb-3">AI-powered expense tracking</p>
+      <h1 class="sm:text-3xl md:text-5xl font-bold text-gray-900 mb-4">
+        Track every rupee.<br> Let AI do the sorting.
+      </h1>
+      <p class="text-gray-300 mb-6">
+        Auto-categorized spending, weekly insights, and budget alerts — without lifting a finger.
+      </p>
+      <button
+        class="border-white shadow-sm shadow-white border h-11 px-5 text-sm rounded-full bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 ">Get
+        Started</button>
+
+      <div
+        class="flex justify-center text-sm items-center mt-8 border-2 border-gray-300 border-dashed bg-white rounded-xl text-gray-400 shadow-lg h-60">
+        📊 Dashboard preview coming soon</div>
+    </div>
+    </div>
+  </section>
+
+  <section id="features" class="py-12 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-2 text-gray-900">Features</h2>
+      <p class="text-center text-gray-600 mb-12">Everything you need, nothing you don't</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 border border-gray-100 rounded-xl hover:shadow-md hover:translate-y-[-4px] transition">
+          <div class="text-3xl mb-3">🤖</div>
+          <h3 class="font-semibold text-gray-900 mb-1">Auto-categorize</h3>
+          <p class="text-sm text-gray-600">AI sorts every transaction automatically.</p>
+        </div>
+
+        <div class="p-6 border border-gray-100 rounded-xl hover:shadow-md hover:translate-y-[-4px] transition">
+          <div class="text-3xl mb-3">📊</div>
+          <h3 class="font-semibold text-gray-900 mb-1">Spending insights</h3>
+          <p class="text-sm text-gray-600">Weekly trends, no manual math</p>
+        </div>
+
+        <div class="p-6 border border-gray-100 rounded-xl hover:shadow-md hover:translate-y-[-4px] transition">
+          <div class="text-3xl mb-3">🔔</div>
+          <h3 class="font-semibold text-gray-900 mb-1">Budget alerts</h3>
+          <p class="text-sm text-gray-600">Nudges before you overspend.</p>
+        </div>
+
+        <div class="p-6 border border-gray-100 rounded-xl hover:shadow-md hover:translate-y-[-4px] transition">
+          <div class="text-3xl mb-3">🔒</div>
+          <h3 class="font-semibold text-gray-900 mb-1">Bank-level security</h3>
+          <p class="text-sm text-gray-600">Your data stays encrypted.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class=" px-4 py-16 bg-blue-500">
+    <div class="container mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <h2 class="text-3xl font-bold text-black mb-4">Why it matters</h2>
+        <p class="text-gray-800 mb-6">
+          Most people lose track of small expenses that quietly add up. ExpenseWise catches them automatically, so you
+          always know where your money actually goes — not just where you think it goes.
+        </p>
+        <ul class="space-y-2">
+          <li class="flex gap-4">
+            <span class="text-indigo-700">✔</span> Save hours of manual tracking every month
+          </li>
+          <li class="flex gap-4 mb-1">
+            <span class="text-indigo-600">✔</span> Spot spending leaks before they become a problem
+          </li>
+          <li class="flex gap-4">
+            <span class="text-indigo-600">✔</span> Set goals and actually stick to them
+          </li>
+          </ul>
+      </div>
+
+      <div class="grid grid-cols-2 gap-4">
+        <div class="bg-white p-4 rounded-xl text-center shadow-md mb-2">
+          <p class="text-3xl font-bold text-indigo-900">5 hrs</p>
+          <p class="text-sm text-gray-700 mt-1">saved per month</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm mb-2">
+          <p class="text-3xl font-bold text-indigo-900">98%</p>
+          <p class="text-sm text-gray-500 mt-1">auto-sort accuracy</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm mb-2">
+          <p class="text-3xl font-bold text-indigo-900">10k+</p>
+          <p class="text-sm text-gray-500 mt-1">users tracking daily</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 text-center shadow-sm mb-2">
+          <p class="text-3xl font-bold text-indigo-900">4.8★</p>
+          <p class="text-sm text-gray-500 mt-1">average rating</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center text-gray-900 mb-12">What people are saying</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="border border-gray-100 rounded-xl p-6 shadow-md">
+          <p class="text-gray-600 mb-4">"Finally stopped guessing where my salary goes. The categories are scary
+            accurate."</p>
+          <div class="flex gap-3 items-center">
+            <div
+              class="h-10 w-10 rounded-full bg-indigo-100 text-indigo-700 flex justify-center items-center font-semibold text-sm">
+              AR</div>
+            <p class="font-semibold text-sm text-gray-900">Aditi R.</p>
+            <p class="text-xs text-gray-500">Freelance designer</p>
+          </div>
+        </div>
+
+        <div class="border border-gray-100 rounded-xl p-6 shadow-md">
+          <p class="text-gray-600 mb-4">"The budget alerts alone saved me from three late fees this year."</p>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center font-semibold text-sm">
+              KM</div>
+            <div>
+              <p class="font-semibold text-sm text-gray-900">Karan M.</p>
+              <p class="text-xs text-gray-500">Software engineer</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="border border-gray-100 rounded-xl p-6 shadow-md">
+          <p class="text-gray-600 mb-4">"Set it up in five minutes. Now I actually know where my money goes."</p>
+          <div class="flex items-center gap-3">
+            <div
+              class="w-10 h-10 rounded-full bg-indigo-100 text-indigo-700 flex items-center justify-center font-semibold text-sm">
+              SP</div>
+            <div>
+              <p class="font-semibold text-sm text-gray-900">Sneha P.</p>
+              <p class="text-xs text-gray-500">Grad student</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id=pricing class="py-16 bg-indigo-900">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold text-white mb-3">Start tracking smarter today</h2>
+      <p class="text-indigo-200 mb-8">Free forever for personal use. Upgrade anytime.</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+        <div class="bg-white rounded-xl p-6 text-left">
+          <p class="font-semibold text-gray-900 mb-1">Free</p>
+          <p class="text-3xl font-bold text-gray-900 mb-4">₹0</p>
+          <ul class="text-sm text-gray-600 space-y-2 mb-6">
+            <li>✔ Auto-categorization</li>
+            <li>✔ Weekly insights</li>
+            <li>✔ 1 budget alert</li>
+          </ul>
+          <button
+            class="w-full h-10 rounded-full border border-gray-300 text-gray-700 text-sm hover:bg-slate-50 shadow-sm">Get
+            Started</button>
+        </div>
+
+        <div class="bg-white rounded-xl p-6 text-left ring-2 ring-purple-400 relative">
+          <span class="absolute -top-3 right-6 bg-purple-400 text-xs px-3 py-1 rounded-full">Popular</span>
+          <p class="font-semibold text-gray-900 mb-1">Pro</p>
+          <p class="text-3xl font-bold text-gray-900 mb-4">₹99<span class="text-sm font-normal text-gray-500">/mo</span>
+          </p>
+          <ul class="text-sm text-gray-600 space-y-2 mb-6">
+            <li>✔ Everything in Free</li>
+            <li>✔ Unlimited budget alerts</li>
+            <li>✔ AI spending reports</li>
+          </ul>
+           <button class="w-full h-10 rounded-full text-white text-sm bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 transition duration-200 transform hover:scale-95">Go Pro</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-white border-t border-gray-100 py-10">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 sm:grid-cols-4 gap-8 mb-8">
+
+      <div>
+        <h3 class="text-indigo-700 font-semibold mb-2">ExpenseWise</h3>
+        <p class="text-sm text-gray-500">AI-powered expense tracking for people who hate spreadsheets.</p>
+      </div>
+
+      <div>
+        <p class="font-semibold text-gray-900 text-sm mb-3">Product</p>
+        <ul class="text-sm text-gray-500 space-y-2">
+          <li><a class="hover:text-blue-500" href="#features">Features</a></li>
+          <li><a class="hover:text-blue-500" href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="font-semibold text-gray-900 text-sm mb-3">Company</p>
+        <ul class="text-sm text-gray-500 space-y-2">
+          <li><a class="hover:text-blue-500" href="#">About</a></li>
+          <li><a class="hover:text-blue-500" href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="font-semibold text-gray-900 text-sm mb-3">Follow us</p>
+        <div class="flex gap-4 text-gray-500 text-sm">
+          <a class="hover:text-blue-500" href="#">X</a>
+          <a class="hover:text-blue-500" href="https://www.linkedin.com/in/avika-rawat-541379243" target="_blank">LinkedIn</a>
+          <a class="hover:text-blue-500" href="https://github.com/avikarawat1229-beep" target="_blank">GitHub</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="border-t border-gray-100 pt-6 text-center text-xs text-gray-400">
+      © 2026 ExpenseWise. All rights reserved.
+    </div>
+  </div>
+</footer>
+</body>
+
+</html>
